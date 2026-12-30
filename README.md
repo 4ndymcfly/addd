@@ -1,3 +1,5 @@
+**English** · [Español](README.es.md)
+
 # ADDD - Advanced Domain DNS Daemon
 
 <div align="center">
