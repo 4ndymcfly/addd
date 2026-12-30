@@ -123,7 +123,7 @@ MIT.
 
 <div align="center">
 
-Por **4ndyMcFly** · [hackingepico.com](https://hackingepico.com) · [GitHub](https://github.com/4ndymcfly) · [LinkedIn]([REDACTED]) · [HackTheBox](https://app.hackthebox.com/profile/1357718)
+Por **4ndyMcFly** · [hackingepico.com](https://hackingepico.com) · [GitHub](https://github.com/4ndymcfly) · [HackTheBox](https://app.hackthebox.com/profile/1357718)
 
 Hecho para la comunidad de pentesting y CTF. Si te ahorra ediciones de `/etc/hosts`, una ⭐ se agradece.
 
